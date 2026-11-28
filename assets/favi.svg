@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF2424"/>
+      <stop offset="100%" stop-color="#C40007"/>
+    </linearGradient>
+  </defs>
+  <path d="M4,10 L32,2 L60,10 L60,38 C60,52 32,62 32,62 C32,62 4,52 4,38 Z" fill="url(#bitGrad)"/>
+  <path d="M22,16 L35,16 C41,16 45,18.5 45,23 C45,26.5 42.5,29 39,30 C43.5,31 46,34.5 46,39 C46,45 41,48 35,48 L22,48 Z M29,22 L29,28 L35,28 C37.5,28 39,27 39,25 C39,23 37.5,22 35,22 Z M29,34 L29,42 L35,42 C38,42 40,40.5 40,38 C40,35.5 38,34 35,34 Z" fill="#FFFFFF"/>
+</svg>
